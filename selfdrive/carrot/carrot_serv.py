@@ -1226,7 +1226,7 @@ class CarrotServ:
       #self.nRoadLimitSpeed = nRoadLimitSpeed
       if self.nRoadLimitSpeed != nRoadLimitSpeed:
         self.nRoadLimitSpeed_counter += 1
-        if self.nRoadLimitSpeed_counter > 5:
+        if self.nRoadLimitSpeed_counter > 1:
           self.nRoadLimitSpeed = nRoadLimitSpeed
       else:
         self.nRoadLimitSpeed_counter = 0
