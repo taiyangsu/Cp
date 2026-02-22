@@ -199,7 +199,7 @@ class CarInterface(CarInterfaceBase):
     ret.pcmCruise = not ret.openpilotLongitudinalControl
     ret.startingState = False # True  # carrot
     ret.vEgoStarting = 0.1
-    ret.startAccel = 1.0
+    ret.startAccel = 0.6
     ret.longitudinalActuatorDelay = 0.5
 
     ret.longitudinalTuning.kpBP = [0.]
