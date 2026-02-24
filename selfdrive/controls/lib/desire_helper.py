@@ -776,7 +776,7 @@ class DesireHelper:
     #变道方向对应的车道数
     lane_count = left_lane_count if atc_blinker_state == BLINKER_LEFT else right_lane_count
     lane_cnt_time = self.left_lane_cnt_time if atc_blinker_state == BLINKER_LEFT else self.right_lane_cnt_time
-    line_type = leftLine if atc_blinker_state == BLINKER_LEFT else right_lane_count if atc_blinker_state == BLINKER_RIGHT else -1
+    line_type = leftLine if atc_blinker_state == BLINKER_LEFT else (rightLine if atc_blinker_state == BLINKER_RIGHT else -1)
 
     #根据车道数量稳定倒计时时间来决定是否要关闭自动变道次数
     if desire_enabled and atc_desire_enabled and atc_left_right and (atc_blinker_state == BLINKER_RIGHT or atc_blinker_state == BLINKER_LEFT): #属于自动提变道类型atc_left或atc_right
